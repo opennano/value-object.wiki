@@ -1,8 +1,10 @@
-* Introduction
+# Introduction
 This document describes solutions to common use cases.
 
 In all examples below, it is assumed you have already included the static import at the top of all your class as follows:
-> import static com.github.opennano.reflectionassert.ReflectionAssertions.*;
+```
+import static com.github.opennano.reflectionassert.ReflectionAssertions.*;
+```
 
 # Use Cases
 ## Strict Object Comparison
