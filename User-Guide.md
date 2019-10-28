@@ -80,7 +80,7 @@ In many cases timestamps are created on objects in the course of running a test,
 ```
 assertReflectionEquals(new Date(1), new Date(2), LENIENT_DATES);
 ```
-This code will execute normally, not throwing an exception, because both values are non-null dates. If either were null this assertion would fail.
+This code will execute normally, not throwing an exception, because both values are non-null dates. If either were null this assertion would fail. The would also pass if both arguments were null.
 
 ## Combining Leniency Modes
 Any of the leniency modes described above can be combined. In fact, the combination of ignoring defaults and collection order is typical and so a convenience method, assertLenientEquals(), is provided for it. A call to 
