@@ -15,7 +15,7 @@ assertReflectionEquals(1, 1f);
 ```
 because the integer 1 will be promoted to a double, as will the float 1.0, and that double value is the same.
 ## Comparing Collections
-Collections and arrays are always comparable with each other, provided the collection iterator provides values in the same order. The comparison engine will compare each item in the collection or array by index. If the values do not match, a difference is reported. If the size of each collection or array is different, them missing or unexpected differences will be reported for all unmatched positions. If an unordered collection is used (and IGNORE_ORDER is not specified), an exception will be thrown as the test would otherwise not produce consistent results.
+Collections and arrays are always comparable with each other, provided the collection iterator provides values in a guaranteed order. The comparison engine will compare each item in the collection or array by index. If the values do not match, a difference is reported. If the size of each collection or array is different, them missing or unexpected differences will be reported for all unmatched positions. If an unordered collection is used (and IGNORE_ORDER is not specified), an exception will be thrown as the test would otherwise not produce consistent results.
 
 ## Strict Object Comparison
 Consider the following class:
